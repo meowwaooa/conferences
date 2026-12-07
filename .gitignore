@@ -1,0 +1,11 @@
+# Локальные настройки и пароли
+/config/local.php
+
+# Файлы редакторов
+.vscode/
+.idea/
+
+# Временные файлы
+*.log
+.DS_Store
+Thumbs.db
